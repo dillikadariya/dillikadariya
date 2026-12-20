@@ -8,13 +8,13 @@ I'm particularly interested in process improvement, workflow design, machine lea
 
 ### What I Work With
 
-- 🤖 **RPA & Automation:** UiPath, Microsoft Power Automate, n8n
-- 🗄️ **Data & Databases:** SQL, MySQL, Oracle, Microsoft SQL Server
-- 🐍 **Programming:** Python, R, MATLAB
-- 📊 **Data Science & Analytics:** pandas, NumPy, scikit-learn, Tableau, Excel
-- 🧠 **Areas of Interest:** Workflow automation, machine learning, quantitative research, AI-enabled automation, process analysis, and problem-solving
+-  **RPA & Automation:** UiPath, Microsoft Power Automate, n8n
+-  **Data & Databases:** SQL, MySQL, Oracle, Microsoft SQL Server
+-  **Programming:** Python, R, MATLAB
+-  **Data Science & Analytics:** pandas, NumPy, scikit-learn, Tableau, Excel
+-  **Areas of Interest:** Workflow automation, machine learning, quantitative research, AI-enabled automation, process analysis, and problem-solving
 
-### 🌐 Connect with Me
+###  Connect with Me
 
 - **LinkedIn:** [linkedin.com/in/dilliramkadariya](https://www.linkedin.com/in/dilliramkadariya/)
 
